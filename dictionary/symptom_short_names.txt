@@ -1,0 +1,52 @@
+Con	便秘（解大便困难） Constipation
+Nau	恶心 Nausea
+Vom	呕吐 Vomit
+Dia	腹泻（拉肚子） Diarrhea
+Dec	食欲下降 Decreased Appetite
+Mus	肌肉痉挛 Muscle Cramp
+Leg	下肢肿胀 Leg Swelling
+Sho	呼吸短促 Shortness of Breath
+Diz	头晕 Dizziness
+Rlg	不宁腿 Restless leg
+Foo	足部麻木或刺痛 Foot Numbness/Tingling
+Fat	疲劳或乏力 Fatigue
+Cou	咳嗽 Cough
+Dry	口干 Dry Mouth
+Bon	骨或关节痛 Bone/Joint Pain
+Che	胸痛 Chest pain
+Hea	头痛 Headache
+Mya	肌肉痛 Myalgia
+Dif	难以集中注意力 Difficulty Concentrating
+Dsk	皮肤干燥 Dry Skin
+Itc	瘙痒 Itching
+Wor	忧虑 Worry
+Ten	紧张 tension
+DFA	入睡困难 Difficulty Falling Asleep
+Eaw	易醒 Easy Waking
+Irr	易怒 Irritability
+Sad	伤心 Sadness
+Anx	焦虑 Anxiety
+Lib	性欲减退 Decreased Libido
+Pho	性冲动困难 dysphoria
+---- Q45-Q51 ----
+Q45_Row1	45、本题询问您感到忧虑的情况—您忧虑通常多久出现一次？
+Q45_Row2	您忧虑通常多严重？
+Q45_Row3	您觉得忧虑对您造成了多少烦恼和困扰？
+Q46_Row1	46、本题询问感到您紧张的情况—您感到紧张多久出现一次？
+Q46_Row2	您感到紧张通常多严重？
+Q46_Row3	您觉得感到紧张对您造成了多少烦恼和困扰？
+Q47_Row1	47、本题询问您入睡困难的情况—您入睡困难通常多久出现一次？
+Q47_Row2	您入睡困难通常多严重？
+Q47_Row3	您觉得入睡困难对您造成了多少烦恼和困扰？
+Q48_Row1	48、本题询问您睡觉时容易醒的情况—您睡觉时容易醒通常多久出现一次？
+Q48_Row2	您睡觉时容易醒通常多严重？
+Q48_Row3	您觉得睡觉时容易醒对您造成了多少烦恼和困扰？
+Q49_Row1	49、本题询问您感到易怒的情况—您感到易怒通常多久出现一次？
+Q49_Row2	您感到易怒通常多严重？
+Q49_Row3	您觉得感到易怒对您造成了多少烦恼和困扰？
+Q50_Row1	50、本题询问您感到伤心的情况—您感到伤心通常多久出现一次？
+Q50_Row2	您感到伤心通常多严重？
+Q50_Row3	您觉得感到伤心对您造成了多少烦恼和困扰？
+Q51_Row1	51、本题询问您感到焦虑的情况—您感到焦虑通常多久出现一次？
+Q51_Row2	您感到焦虑通常多严重？
+Q51_Row3	您觉得感到焦虑对您造成了多少烦恼和困扰？
