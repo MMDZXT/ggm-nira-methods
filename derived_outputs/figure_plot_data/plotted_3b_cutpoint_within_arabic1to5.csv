@@ -1,0 +1,13 @@
+a,b,metric,median,lower,upper,n,point,family,attribute,metric_lab
+ggm_frequency_ge2,ggm_frequency_ge3,spearman,0.785761957730812,0.619132369299221,0.882925472747497,250,0.865183537263626,GGM,Frequency,Spearman ρ (ge2 ↔ ge3)
+ggm_frequency_ge2,ggm_frequency_ge3,jaccard5,0.428571428571429,0.25,0.666666666666667,250,0.666666666666667,GGM,Frequency,Top-5 Jaccard (ge2 ↔ ge3)
+ggm_severity_ge2,ggm_severity_ge3,spearman,0.728587319243604,0.52797552836485,0.860177975528365,250,0.770856507230256,GGM,Severity,Spearman ρ (ge2 ↔ ge3)
+ggm_severity_ge2,ggm_severity_ge3,jaccard5,0.428571428571429,0.111111111111111,0.666666666666667,250,0.666666666666667,GGM,Severity,Top-5 Jaccard (ge2 ↔ ge3)
+ggm_distress_ge2,ggm_distress_ge3,spearman,0.75817575083426,0.552847608453838,0.873381535038932,250,0.80734149054505,GGM,Distress,Spearman ρ (ge2 ↔ ge3)
+ggm_distress_ge2,ggm_distress_ge3,jaccard5,0.428571428571429,0.25,0.666666666666667,250,0.428571428571429,GGM,Distress,Top-5 Jaccard (ge2 ↔ ge3)
+ising_frequency_ge2,ising_frequency_ge3,spearman,0.545050055617353,0.322021762698538,0.730378197997775,250,0.442491657397108,Ising,Frequency,Spearman ρ (ge2 ↔ ge3)
+ising_frequency_ge2,ising_frequency_ge3,jaccard5,0.428571428571429,0.25,1,250,0.666666666666667,Ising,Frequency,Top-5 Jaccard (ge2 ↔ ge3)
+ising_severity_ge2,ising_severity_ge3,spearman,0.513904338153504,0.240344827586207,0.728271585810202,250,0.394259653123831,Ising,Severity,Spearman ρ (ge2 ↔ ge3)
+ising_severity_ge2,ising_severity_ge3,jaccard5,0.428571428571429,0.25,1,250,0.428571428571429,Ising,Severity,Top-5 Jaccard (ge2 ↔ ge3)
+ising_distress_ge2,ising_distress_ge3,spearman,0.561512791991101,0.325328142380423,0.753950902720089,250,0.530589543937709,Ising,Distress,Spearman ρ (ge2 ↔ ge3)
+ising_distress_ge2,ising_distress_ge3,jaccard5,0.428571428571429,0.25,1,250,0.428571428571429,Ising,Distress,Top-5 Jaccard (ge2 ↔ ge3)

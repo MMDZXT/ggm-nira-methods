@@ -1,0 +1,9 @@
+endpoint,domain,a,b,metric,n_success,lower,median,upper,contrast,metric_lab
+joint,all,ising_occurrence,ggm_frequency,spearman,1000,-0.640511679644049,-0.435817575083426,-0.173704115684093,vs Freq. GGM,Spearman rank ρ
+joint,all,ising_occurrence,ggm_frequency,jaccard5,1000,0,0,0,vs Freq. GGM,Top-5 Jaccard
+joint,all,ising_occurrence,ggm_severity,spearman,1000,-0.64412680756396,-0.437399178272795,-0.17860956618465,vs Sev. GGM,Spearman rank ρ
+joint,all,ising_occurrence,ggm_severity,jaccard5,1000,0,0,0,vs Sev. GGM,Top-5 Jaccard
+joint,all,ising_occurrence,ggm_distress,spearman,1000,-0.672525027808676,-0.450723025583982,-0.187918055347388,vs Dist. GGM,Spearman rank ρ
+joint,all,ising_occurrence,ggm_distress,jaccard5,1000,0,0,0,vs Dist. GGM,Top-5 Jaccard
+joint,all,ising_occurrence,ggm_occurrence,spearman,1000,-0.627608453837597,-0.410011123470523,-0.139410456062291,vs Occ. GGM,Spearman rank ρ
+joint,all,ising_occurrence,ggm_occurrence,jaccard5,1000,0,0,0,vs Occ. GGM,Top-5 Jaccard

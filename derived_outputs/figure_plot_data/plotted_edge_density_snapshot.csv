@@ -1,0 +1,5 @@
+pipeline,density,edges,family
+Ising Occ.,0.214,93/435,Ising
+GGM Freq.,0.784,341/435,GGM
+GGM Sev.,0.828,360/435,GGM
+GGM Dist.,0.738,321/435,GGM

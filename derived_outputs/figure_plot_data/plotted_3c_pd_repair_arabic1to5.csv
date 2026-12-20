@@ -1,0 +1,11 @@
+pipeline,group,repair,attempted,rate,short
+ggm_frequency,Ordinal,167,250,0.668,Freq
+ggm_severity,Ordinal,167,250,0.668,Sev
+ggm_distress,Ordinal,182,250,0.728,Dist
+ggm_occurrence,Occurrence,248,250,0.992,Occ
+ggm_frequency_ge2,Cutpoint ≥2,250,250,1,Freq≥2
+ggm_severity_ge2,Cutpoint ≥2,250,250,1,Sev≥2
+ggm_distress_ge2,Cutpoint ≥2,250,250,1,Dist≥2
+ggm_frequency_ge3,Cutpoint ≥3,250,250,1,Freq≥3
+ggm_severity_ge3,Cutpoint ≥3,250,250,1,Sev≥3
+ggm_distress_ge3,Cutpoint ≥3,250,250,1,Dist≥3

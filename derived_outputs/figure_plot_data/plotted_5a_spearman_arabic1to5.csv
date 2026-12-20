@@ -1,0 +1,13 @@
+scenario,method,metric,planned,successful,n_metric,mean,monte_carlo_se,scenario_lab,method_lab
+dynamic_1200_moderate,ggm,spearman,50,50,41,-0.355237873036319,0.0456240555510038,"Dynamic
+N=1,200",GGM fit
+ising_1200_moderate,ggm,spearman,50,50,50,0.709840555547713,0.0204574725422492,"Ising gen.
+N=1,200",GGM fit
+latent_1200_moderate,ggm,spearman,50,50,50,0.844285714285714,0.0167768122153363,"Latent Gauss.
+N=1,200",GGM fit
+dynamic_1200_moderate,ising,spearman,50,50,50,0.0378843131286037,0.0544905802117504,"Dynamic
+N=1,200",Ising fit
+ising_1200_moderate,ising,spearman,50,50,50,0.841428571428572,0.0154918437695178,"Ising gen.
+N=1,200",Ising fit
+latent_1200_moderate,ising,spearman,50,50,50,0.228816673880961,0.0520193932172062,"Latent Gauss.
+N=1,200",Ising fit

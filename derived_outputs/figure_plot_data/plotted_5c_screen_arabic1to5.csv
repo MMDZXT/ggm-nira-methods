@@ -1,0 +1,6 @@
+idx,kicker,value,detail,tone,x0,x1,xc
+1,SHARED ROBUST CANDIDATE,NONE,"Top-5 in both occurrence models
++ ≥2 original ordinal GGMs",empty,0.005,0.3283333333333333,0.16666666666666666
+2,PAIRED DRAWS WITH ANY ELIGIBLE NODE,"6 / 1,000","of 1,000 paired bootstrap draws
+(joint exploratory rule)",rare,0.3383333333333333,0.6616666666666666,0.5
+3,HIGHEST NODE-SPECIFIC JOINT SELECTION,0.2%,Decreased libido,rare,0.6716666666666666,0.995,0.8333333333333333

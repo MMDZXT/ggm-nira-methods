@@ -1,0 +1,151 @@
+node,source_domain,target_domain,native_priority,target_mean_change,source_marginal_change,rank,configuration,bridge_strength,bridge_ei,pipeline,direction,eng,family
+Con,physical,psychological,0.037862361281409,-0.206372753532199,-1.20934087639098,25,ggm_distress,0.197448428032054,-0.0620084188207409,GGM Dist,Physical → Psychological,Constipation,GGM
+Nau,physical,psychological,0.714304586695151,-0.986135314296146,-2.41280547532428,11,ggm_distress,0.194371464697991,0.114742364047429,GGM Dist,Physical → Psychological,Nausea,GGM
+Vom,physical,psychological,0.32487439357097597,-0.667062148307532,-2.16286894781248,20,ggm_distress,0.318791982298838,-0.0185199405245356,GGM Dist,Physical → Psychological,Vomit,GGM
+Dia,physical,psychological,0.309870993827765,-0.595857806846071,-1.58779257209581,21,ggm_distress,0.328468407830459,0.196366763128565,GGM Dist,Physical → Psychological,Diarrhea,GGM
+Dec,physical,psychological,0.251833736713294,-0.593988296110341,-1.55839370166621,23,ggm_distress,0.155668116468201,0.155668116468201,GGM Dist,Physical → Psychological,Dec. appetite,GGM
+Mus,physical,psychological,0.266379801428345,-0.60520154916268,-1.67626981254375,22,ggm_distress,0.201404109295792,0.163626901054202,GGM Dist,Physical → Psychological,Muscle cramp,GGM
+Leg,physical,psychological,0.400879052839576,-0.75289559309948,-1.89716171080338,18,ggm_distress,0.119712374969183,0.00655889830299163,GGM Dist,Physical → Psychological,Leg swelling,GGM
+Sho,physical,psychological,0.82360933093718,-1.08206141254162,-2.33550736241241,8,ggm_distress,0.175907524577548,0.108076184194532,GGM Dist,Physical → Psychological,Shortness of breath,GGM
+Diz,physical,psychological,0.456422538932423,-0.756503486968152,-1.8950201564998,17,ggm_distress,0.498355899576123,-0.013472980449198,GGM Dist,Physical → Psychological,Dizziness,GGM
+Rlg,physical,psychological,0.664425884901834,-0.963252351384694,-2.11537518316823,12,ggm_distress,0.152865555667296,-0.0997527050635338,GGM Dist,Physical → Psychological,Restless leg,GGM
+Foo,physical,psychological,0.5808343100245,-0.897996183910347,-2.05953387565829,14,ggm_distress,0.0798708952522385,-0.0798708952522385,GGM Dist,Physical → Psychological,Foot numbness,GGM
+Fat,physical,psychological,0.534290318910852,-0.877066049604073,-1.85955645514191,16,ggm_distress,0.04874550424621,0.0435224693091355,GGM Dist,Physical → Psychological,Fatigue,GGM
+Cou,physical,psychological,0.244703686887219,-0.578430023038519,-1.65382396329463,24,ggm_distress,0.0706202786028255,-0.0706202786028255,GGM Dist,Physical → Psychological,Cough,GGM
+Dry,physical,psychological,0.380867935332275,-0.740436977880735,-1.70065440896853,19,ggm_distress,0.121964092551033,0.121964092551033,GGM Dist,Physical → Psychological,Dry mouth,GGM
+Bon,physical,psychological,0.82581585352586,-1.08732227473246,-2.25852447461555,7,ggm_distress,0.24151450161001,0.150981099459909,GGM Dist,Physical → Psychological,Bone/joint pain,GGM
+Che,physical,psychological,1.81594134581691,-1.5792132835914,-3.13310561670273,4,ggm_distress,0.152291806972603,-0.00864954634847477,GGM Dist,Physical → Psychological,Chest pain,GGM
+Hea,physical,psychological,0.564931636829849,-0.887980387891729,-2.11579513574508,15,ggm_distress,0.101326315750849,-0.101326315750849,GGM Dist,Physical → Psychological,Headache,GGM
+Mya,physical,psychological,1.63950186175987,-1.55773543280252,-2.90508548546477,5,ggm_distress,0.138960658105312,0.138960658105312,GGM Dist,Physical → Psychological,Myalgia,GGM
+Dif,physical,psychological,2.64945634027334,-1.97460211548965,-3.05129793866374,2,ggm_distress,0.422644133642352,0.422644133642352,GGM Dist,Physical → Psychological,Diff. concentrating,GGM
+Dsk,physical,psychological,0.645554036554396,-0.92224549469746,-2.1375849382264,13,ggm_distress,0.152264053035596,-0.00316329864006223,GGM Dist,Physical → Psychological,Dry skin,GGM
+Itc,physical,psychological,0.740385456028899,-0.955038174820747,-2.29998728449899,10,ggm_distress,0.321617474525386,0.0230008566672684,GGM Dist,Physical → Psychological,Itching,GGM
+Wor,psychological,physical,8.8024336769275,-2.40646992170492,-5.21128138007261,2,ggm_distress,1.00181589415895,0.0880788522811366,GGM Dist,Psychological → Physical,Worry,GGM
+Ten,psychological,physical,14.4989662627849,-3.1594483808634,-6.36859261151805,1,ggm_distress,1.10633259754033,0.949296198953902,GGM Dist,Psychological → Physical,Tension,GGM
+DFA,physical,psychological,0.779010743862467,-1.06244770881196,-2.15481076074469,9,ggm_distress,0.154636532116143,0.154636532116143,GGM Dist,Physical → Psychological,Diff. falling asleep,GGM
+Eaw,physical,psychological,0.891876162286022,-1.14258674713222,-2.28192299843139,6,ggm_distress,0.297609089622,0.143385426798813,GGM Dist,Physical → Psychological,Easy waking,GGM
+Irr,psychological,physical,1.2568878921007,-0.899467819216491,-2.26393610825925,5,ggm_distress,1.05915580256065,0.377445023907194,GGM Dist,Psychological → Physical,Irritability,GGM
+Sad,psychological,physical,2.35620460029864,-1.2311037850285,-2.96619921302377,4,ggm_distress,1.04141681967113,0.123615203425891,GGM Dist,Psychological → Physical,Sadness,GGM
+Anx,psychological,physical,2.38174854220984,-1.22848645465693,-2.98240787982661,3,ggm_distress,0.993659977449301,0.261658853760726,GGM Dist,Psychological → Physical,Anxiety,GGM
+Lib,physical,psychological,2.65465044847054,-1.9678992685561,-3.60699987691003,1,ggm_distress,0.189414070516694,0.189414070516694,GGM Dist,Physical → Psychological,Dec. libido,GGM
+Pho,physical,psychological,2.1807612731093,-1.74811673864768,-3.34024304812433,3,ggm_distress,0.365907821417633,0.123929945418731,GGM Dist,Physical → Psychological,Dysphoria (sexual),GGM
+Con,physical,psychological,0.0461355116775844,-0.228385013072045,-1.19129532230937,25,ggm_frequency,0.272087762338964,-0.0239219797379817,GGM Freq,Physical → Psychological,Constipation,GGM
+Nau,physical,psychological,0.655431480807307,-0.954310071619634,-2.34292889461469,10,ggm_frequency,0.171138467907709,0.135958269865472,GGM Freq,Physical → Psychological,Nausea,GGM
+Vom,physical,psychological,0.311181092476255,-0.646700508428398,-2.13125096533102,20,ggm_frequency,0.251933954307985,-0.0193110893095502,GGM Freq,Physical → Psychological,Vomit,GGM
+Dia,physical,psychological,0.227705746193174,-0.513960645269664,-1.45864827018375,23,ggm_frequency,0.291934104840719,0.18753164337596,GGM Freq,Physical → Psychological,Diarrhea,GGM
+Dec,physical,psychological,0.278710029313531,-0.61512293925147,-1.64298446824222,21,ggm_frequency,0.14866649609165,0.14866649609165,GGM Freq,Physical → Psychological,Dec. appetite,GGM
+Mus,physical,psychological,0.250742585082623,-0.602101966766494,-1.6918042211696,22,ggm_frequency,0.174545688333583,0.140764434497354,GGM Freq,Physical → Psychological,Muscle cramp,GGM
+Leg,physical,psychological,0.402353165883402,-0.766992949121997,-1.85125003727838,17,ggm_frequency,0.142013086295955,0.0826272229840272,GGM Freq,Physical → Psychological,Leg swelling,GGM
+Sho,physical,psychological,0.777318047466039,-1.05413603769165,-2.32879876974023,8,ggm_frequency,0.1733236644957,0.0521523639250814,GGM Freq,Physical → Psychological,Shortness of breath,GGM
+Diz,physical,psychological,0.391115084123277,-0.706199070532839,-1.81296856466408,18,ggm_frequency,0.49852341658022,0.0157370155053831,GGM Freq,Physical → Psychological,Dizziness,GGM
+Rlg,physical,psychological,0.548758949947337,-0.874268013999366,-1.98602810868398,12,ggm_frequency,0.118214305770447,-0.0553748655655749,GGM Freq,Physical → Psychological,Restless leg,GGM
+Foo,physical,psychological,0.470175608836663,-0.81139202469894,-1.9458000390366,16,ggm_frequency,0.0947039054597038,-0.0947039054597038,GGM Freq,Physical → Psychological,Foot numbness,GGM
+Fat,physical,psychological,0.48370723509296,-0.83170102308906,-1.82192991626627,15,ggm_frequency,0.055976770525831,0.042728684131572,GGM Freq,Physical → Psychological,Fatigue,GGM
+Cou,physical,psychological,0.179282829791406,-0.49652436207813,-1.56979057909149,24,ggm_frequency,0.0674983256209878,-0.0674983256209878,GGM Freq,Physical → Psychological,Cough,GGM
+Dry,physical,psychological,0.340339773454833,-0.685208381431827,-1.66183779267901,19,ggm_frequency,0.167635578418922,0.0791715054877688,GGM Freq,Physical → Psychological,Dry mouth,GGM
+Bon,physical,psychological,0.767035960554392,-1.04158647438617,-2.2017565171939,9,ggm_frequency,0.308264194095212,0.153320272085646,GGM Freq,Physical → Psychological,Bone/joint pain,GGM
+Che,physical,psychological,1.46392795767564,-1.42101018588869,-2.91759645945928,4,ggm_frequency,0.282749861436902,0.00207823162015995,GGM Freq,Physical → Psychological,Chest pain,GGM
+Hea,physical,psychological,0.499398887409092,-0.841575472931266,-2.03796405735203,14,ggm_frequency,0.0853136585322515,-0.0520086867704539,GGM Freq,Physical → Psychological,Headache,GGM
+Mya,physical,psychological,1.26291449855559,-1.37260925226673,-2.6910296391572,5,ggm_frequency,0.226377531824086,0.0956161885103873,GGM Freq,Physical → Psychological,Myalgia,GGM
+Dif,physical,psychological,2.27442220830208,-1.82937109129157,-2.85869302857352,1,ggm_frequency,0.395252915580819,0.395252915580819,GGM Freq,Physical → Psychological,Diff. concentrating,GGM
+Dsk,physical,psychological,0.570949060855856,-0.848103676240277,-2.04094397314405,11,ggm_frequency,0.228637635379707,0.0560898481679065,GGM Freq,Physical → Psychological,Dry skin,GGM
+Itc,physical,psychological,0.521865477429272,-0.810453602338045,-2.10940035792318,13,ggm_frequency,0.195617985867333,-0.00672026588036701,GGM Freq,Physical → Psychological,Itching,GGM
+Wor,psychological,physical,6.48775760783393,-2.04946316304212,-4.59137537110302,2,ggm_frequency,0.947608663487251,0.136611284949197,GGM Freq,Psychological → Physical,Worry,GGM
+Ten,psychological,physical,9.42924602203546,-2.49072753436292,-5.27435984030751,1,ggm_frequency,1.23249690919168,0.916146810454102,GGM Freq,Psychological → Physical,Tension,GGM
+DFA,physical,psychological,0.787906177735198,-1.06349448044559,-2.2533209215574,7,ggm_frequency,0.209259144337044,0.141052139296987,GGM Freq,Physical → Psychological,Diff. falling asleep,GGM
+Eaw,physical,psychological,0.859435644097104,-1.12483008300578,-2.34061163742443,6,ggm_frequency,0.178521223817338,0.12170239419486,GGM Freq,Physical → Psychological,Easy waking,GGM
+Irr,psychological,physical,1.44487370777709,-0.969607448408071,-2.38904050776542,5,ggm_frequency,0.975514743444904,0.485760290257998,GGM Freq,Psychological → Physical,Irritability,GGM
+Sad,psychological,physical,2.0245428945312,-1.11550510649968,-2.8413516554094,4,ggm_frequency,1.06675254721124,0.0455199871739135,GGM Freq,Psychological → Physical,Sadness,GGM
+Anx,psychological,physical,2.50906426966917,-1.24201024153721,-3.10276824880383,3,ggm_frequency,1.02961018451787,0.237678468382917,GGM Freq,Psychological → Physical,Anxiety,GGM
+Lib,physical,psychological,2.08264356216253,-1.7322447931540501,-3.3546422294902,2,ggm_frequency,0.170063481149556,0.141866786827461,GGM Freq,Physical → Psychological,Dec. libido,GGM
+Pho,physical,psychological,1.93560320508319,-1.6457626863302,-3.21399771056325,3,ggm_frequency,0.343729888844319,0.148939547414252,GGM Freq,Physical → Psychological,Dysphoria (sexual),GGM
+Con,physical,psychological,0.0335337363018493,-0.202662129960163,-1.1742856060159,25,ggm_severity,0.223995365730377,-0.0510159053988724,GGM Sev,Physical → Psychological,Constipation,GGM
+Nau,physical,psychological,0.730669088148267,-0.985305855357771,-2.47838752937554,9,ggm_severity,0.297281026991773,0.147669938914642,GGM Sev,Physical → Psychological,Nausea,GGM
+Vom,physical,psychological,0.341895144855871,-0.672547433179834,-2.22652398422232,20,ggm_severity,0.342158950195557,-0.031472927803518,GGM Sev,Physical → Psychological,Vomit,GGM
+Dia,physical,psychological,0.283407396538555,-0.563903734505302,-1.58311055527771,21,ggm_severity,0.430787739513408,0.171070129670674,GGM Sev,Physical → Psychological,Diarrhea,GGM
+Dec,physical,psychological,0.246445281485422,-0.589875622013985,-1.61132351426391,23,ggm_severity,0.111247661201663,0.111247661201663,GGM Sev,Physical → Psychological,Dec. appetite,GGM
+Mus,physical,psychological,0.257924080722383,-0.60248356361926,-1.77115038858193,22,ggm_severity,0.193526058113962,0.0853223706554318,GGM Sev,Physical → Psychological,Muscle cramp,GGM
+Leg,physical,psychological,0.379326452189716,-0.746100002108684,-1.85826017922833,18,ggm_severity,0.180946987497825,0.0440596183519829,GGM Sev,Physical → Psychological,Leg swelling,GGM
+Sho,physical,psychological,0.886827453996632,-1.1127650520352,-2.46149955958457,7,ggm_severity,0.291598422512877,0.117674979020551,GGM Sev,Physical → Psychological,Shortness of breath,GGM
+Diz,physical,psychological,0.431329970904447,-0.751953860538786,-1.91735511558822,17,ggm_severity,0.590916953416874,0.0231055368307472,GGM Sev,Physical → Psychological,Dizziness,GGM
+Rlg,physical,psychological,0.572442800679602,-0.909922612116563,-2.07336574514429,14,ggm_severity,0.177346238904495,-0.0857945935253204,GGM Sev,Physical → Psychological,Restless leg,GGM
+Foo,physical,psychological,0.562769051009318,-0.892540623058746,-2.05058778134935,15,ggm_severity,0.0721250923575795,-0.0451536997434621,GGM Sev,Physical → Psychological,Foot numbness,GGM
+Fat,physical,psychological,0.540383621345186,-0.891859385000922,-1.90000061574279,16,ggm_severity,0.12988137407342,0.0354181683439473,GGM Sev,Physical → Psychological,Fatigue,GGM
+Cou,physical,psychological,0.216645475138816,-0.549617928001281,-1.66032771212538,24,ggm_severity,0.123003501142642,-0.0951645715520593,GGM Sev,Physical → Psychological,Cough,GGM
+Dry,physical,psychological,0.377425987945466,-0.730403659963732,-1.68905885489985,19,ggm_severity,0.210515146491305,0.115704156345887,GGM Sev,Physical → Psychological,Dry mouth,GGM
+Bon,physical,psychological,0.789506043533818,-1.05255193826404,-2.22738486770964,8,ggm_severity,0.340025592238192,0.147860775459418,GGM Sev,Physical → Psychological,Bone/joint pain,GGM
+Che,physical,psychological,1.75033556683168,-1.52369717370203,-3.18123550096392,4,ggm_severity,0.585337762138189,-0.0151451619492529,GGM Sev,Physical → Psychological,Chest pain,GGM
+Hea,physical,psychological,0.586760157136913,-0.912479279531898,-2.20093475678355,13,ggm_severity,0.0590931198738985,-0.0590931198738985,GGM Sev,Physical → Psychological,Headache,GGM
+Mya,physical,psychological,1.32737592437839,-1.41185836379608,-2.70469050869332,5,ggm_severity,0.176855403914414,0.113866642584401,GGM Sev,Physical → Psychological,Myalgia,GGM
+Dif,physical,psychological,2.50941442322707,-1.92978416920797,-3.0145336134447702,1,ggm_severity,0.365879148029851,0.365879148029851,GGM Sev,Physical → Psychological,Diff. concentrating,GGM
+Dsk,physical,psychological,0.655303185078276,-0.934308640340125,-2.15543520260037,12,ggm_severity,0.194062711029869,0.00807715118410393,GGM Sev,Physical → Psychological,Dry skin,GGM
+Itc,physical,psychological,0.726905562391953,-0.932861103716024,-2.35182391187876,10,ggm_severity,0.348425455701717,0.0370325300070279,GGM Sev,Physical → Psychological,Itching,GGM
+Wor,psychological,physical,8.01387506314219,-2.28165915755313,-5.04000503348203,2,ggm_severity,1.05793023551256,0.136637945049914,GGM Sev,Psychological → Physical,Worry,GGM
+Ten,psychological,physical,9.90965551371428,-2.553365913154,-5.42985589880344,1,ggm_severity,1.41215419492513,0.83823126951167,GGM Sev,Psychological → Physical,Tension,GGM
+DFA,physical,psychological,0.68628812216119,-1.00746497411111,-2.14919293002238,11,ggm_severity,0.162022168488309,0.0915558079324765,GGM Sev,Physical → Psychological,Diff. falling asleep,GGM
+Eaw,physical,psychological,0.899068562035284,-1.16203401417344,-2.36544928878632,6,ggm_severity,0.275260633730075,0.166796490469197,GGM Sev,Physical → Psychological,Easy waking,GGM
+Irr,psychological,physical,1.57272100126148,-1.00266220497952,-2.47689163512973,5,ggm_severity,1.27091208181342,0.40283732084587,GGM Sev,Psychological → Physical,Irritability,GGM
+Sad,psychological,physical,2.66129908085104,-1.27591517954264,-3.18661802972267,4,ggm_severity,1.44823921636804,0.0167553169539713,GGM Sev,Psychological → Physical,Sadness,GGM
+Anx,psychological,physical,3.27617795893075,-1.39983584116496,-3.50076301340217,3,ggm_severity,1.38859415338072,0.266803878394963,GGM Sev,Psychological → Physical,Anxiety,GGM
+Lib,physical,psychological,2.49649471249223,-1.90336655674166,-3.6461145950533,2,ggm_severity,0.283978518308302,0.126816327444177,GGM Sev,Physical → Psychological,Dec. libido,GGM
+Pho,physical,psychological,2.21483309079191,-1.76991873440565,-3.44952724394486,3,ggm_severity,0.411558850403296,0.134948278156594,GGM Sev,Physical → Psychological,Dysphoria (sexual),GGM
+Con,physical,psychological,-9.6e-4,9.6e-4,-0.0986,18,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Constipation,Ising
+Nau,physical,psychological,-0.00112,0.00112,-0.0588,19,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Nausea,Ising
+Vom,physical,psychological,-0.00128,0.00128,-0.0466,20,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Vomit,Ising
+Dia,physical,psychological,0.00132,-0.00132,-0.048,6,ising_occurrence,0.497274119824144,0.497274119824144,Ising Occ,Physical → Psychological,Diarrhea,Ising
+Dec,physical,psychological,3.1999999999999e-4,-3.1999999999999e-4,-0.074,13,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Dec. appetite,Ising
+Mus,physical,psychological,-4.00000000000011e-5,4.00000000000011e-5,-0.0528,15.5,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Muscle cramp,Ising
+Leg,physical,psychological,-3.2e-4,3.2e-4,-0.0322,17,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Leg swelling,Ising
+Sho,physical,psychological,7.9999999999999e-4,-7.9999999999999e-4,-0.03,8,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Shortness of breath,Ising
+Diz,physical,psychological,-4.00000000000011e-5,4.00000000000011e-5,-0.069,15.5,ising_occurrence,0.23613611400854,0.23613611400854,Ising Occ,Physical → Psychological,Dizziness,Ising
+Rlg,physical,psychological,-0.00232,0.00232,-0.0186,22,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Restless leg,Ising
+Foo,physical,psychological,0.00188,-0.00188,-0.0318,4,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Foot numbness,Ising
+Fat,physical,psychological,-4.00000000000005e-5,4.00000000000005e-5,-0.0822,14,ising_occurrence,0.282266734411959,0.282266734411959,Ising Occ,Physical → Psychological,Fatigue,Ising
+Cou,physical,psychological,-0.00248,0.00248,-0.0516,23,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Cough,Ising
+Dry,physical,psychological,5.2e-4,-5.2e-4,-0.0774,11,ising_occurrence,0.303017952683821,0.303017952683821,Ising Occ,Physical → Psychological,Dry mouth,Ising
+Bon,physical,psychological,0.00256,-0.00256,-0.0422,1,ising_occurrence,0.447173890113715,0.447173890113715,Ising Occ,Physical → Psychological,Bone/joint pain,Ising
+Che,physical,psychological,-0.00132,0.00132,-0.0112,21,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Chest pain,Ising
+Hea,physical,psychological,4e-4,-4e-4,-0.036,12,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Headache,Ising
+Mya,physical,psychological,-0.00248,0.00248,-0.0196,24,ising_occurrence,0.518664712688681,0.518664712688681,Ising Occ,Physical → Psychological,Myalgia,Ising
+Dif,physical,psychological,0.00232,-0.00232,-0.0246,2,ising_occurrence,1.90332683808253,1.90332683808253,Ising Occ,Physical → Psychological,Diff. concentrating,Ising
+Dsk,physical,psychological,5.9999999999999e-4,-5.9999999999999e-4,-0.0814,10,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Dry skin,Ising
+Itc,physical,psychological,0.00168,-0.00168,-0.085,5,ising_occurrence,0,0,Ising Occ,Physical → Psychological,Itching,Ising
+Wor,psychological,physical,-0.001224,0.001224,-0.0258,5,ising_occurrence,0.515930089940024,0.515930089940024,Ising Occ,Psychological → Physical,Worry,Ising
+Ten,psychological,physical,-0.001168,0.001168,-0.018,3,ising_occurrence,1.66749948022171,1.66749948022171,Ising Occ,Psychological → Physical,Tension,Ising
+DFA,physical,psychological,-0.0032,0.0032,-0.09,25,ising_occurrence,1.06718467632086,1.06718467632086,Ising Occ,Physical → Psychological,Diff. falling asleep,Ising
+Eaw,physical,psychological,0.00208,-0.00208,-0.0666,3,ising_occurrence,0.672956577325433,0.672956577325433,Ising Occ,Physical → Psychological,Easy waking,Ising
+Irr,psychological,physical,-5.36e-4,5.36e-4,-0.0294,1,ising_occurrence,2.57427123442712,2.57427123442712,Ising Occ,Psychological → Physical,Irritability,Ising
+Sad,psychological,physical,-8.2399999999999e-4,8.2399999999999e-4,-0.0108,2,ising_occurrence,0.384334506354229,0.384334506354229,Ising Occ,Psychological → Physical,Sadness,Ising
+Anx,psychological,physical,-0.0012,0.0012,-0.028,4,ising_occurrence,1.89676005167633,1.89676005167633,Ising Occ,Psychological → Physical,Anxiety,Ising
+Lib,physical,psychological,0.001,-0.001,-0.0398,7,ising_occurrence,0.614939880155119,0.614939880155119,Ising Occ,Physical → Psychological,Dec. libido,Ising
+Pho,physical,psychological,7.2e-4,-7.2e-4,-0.02,9,ising_occurrence,0.4958538670046,0.4958538670046,Ising Occ,Physical → Psychological,Dysphoria (sexual),Ising
+Con,physical,psychological,0.039375646281151,-0.199826334565824,-1.1878388242046,25,ggm_occurrence,0.217280548133974,-0.0126418412501585,GGM Occ,Physical → Psychological,Constipation,GGM
+Nau,physical,psychological,0.879752734053258,-1.07916589727279,-2.6674990122581,8,ggm_occurrence,0.251524523528805,0.150393072342074,GGM Occ,Physical → Psychological,Nausea,GGM
+Vom,physical,psychological,0.351060901421645,-0.658165163955117,-2.41500255125847,21,ggm_occurrence,0.272148751039518,-0.0824225759799077,GGM Occ,Physical → Psychological,Vomit,GGM
+Dia,physical,psychological,0.390761454292613,-0.591882437452195,-1.71710370735347,19,ggm_occurrence,0.705392236378498,0.20418270848338,GGM Occ,Physical → Psychological,Diarrhea,GGM
+Dec,physical,psychological,0.318916839186558,-0.638497863386755,-1.69939001710098,22,ggm_occurrence,0.137315345911048,0.137315345911048,GGM Occ,Physical → Psychological,Dec. appetite,GGM
+Mus,physical,psychological,0.222735432855425,-0.55508179513354,-1.62845760348049,24,ggm_occurrence,0.271021808467433,0.142278397273562,GGM Occ,Physical → Psychological,Muscle cramp,GGM
+Leg,physical,psychological,0.39289952799009,-0.762403308945615,-1.89132225501988,18,ggm_occurrence,0.157939241458024,0.0911823636887257,GGM Occ,Physical → Psychological,Leg swelling,GGM
+Sho,physical,psychological,0.750934798445781,-1.00670452733524,-2.27869740057024,10,ggm_occurrence,0.326916085192746,0.107384348970473,GGM Occ,Physical → Psychological,Shortness of breath,GGM
+Diz,physical,psychological,0.542881003948431,-0.784747845317126,-2.02495269047125,16,ggm_occurrence,0.682044077055763,-0.0141245990352615,GGM Occ,Physical → Psychological,Dizziness,GGM
+Rlg,physical,psychological,0.543934076518688,-0.854806629784174,-2.05468920814136,15,ggm_occurrence,0.155146281981843,-0.155146281981843,GGM Occ,Physical → Psychological,Restless leg,GGM
+Foo,physical,psychological,0.547714711283051,-0.853280919296865,-2.02784478852555,13,ggm_occurrence,0.111235283214177,-0.111235283214177,GGM Occ,Physical → Psychological,Foot numbness,GGM
+Fat,physical,psychological,0.547649032074715,-0.892975124959823,-1.93194965133068,14,ggm_occurrence,0.236851937021348,0.0133690639546366,GGM Occ,Physical → Psychological,Fatigue,GGM
+Cou,physical,psychological,0.227702865046153,-0.551763657231845,-1.67022408390316,23,ggm_occurrence,0.193436634011543,-0.0622533752761483,GGM Occ,Physical → Psychological,Cough,GGM
+Dry,physical,psychological,0.377149792133382,-0.735485184237818,-1.70798811045023,20,ggm_occurrence,0.159096207177874,0.125731626956953,GGM Occ,Physical → Psychological,Dry mouth,GGM
+Bon,physical,psychological,0.998625909006364,-1.17949456489263,-2.39410453124619,6,ggm_occurrence,0.42040203784907,0.205453637665111,GGM Occ,Physical → Psychological,Bone/joint pain,GGM
+Che,physical,psychological,1.77056267651074,-1.52747365393948,-3.16495027549686,4,ggm_occurrence,0.358852801251164,-0.0324708511621434,GGM Occ,Physical → Psychological,Chest pain,GGM
+Hea,physical,psychological,0.519924805409898,-0.859099627980048,-2.12713044776095,17,ggm_occurrence,0.0374824198118588,-0.0164902188416126,GGM Occ,Physical → Psychological,Headache,GGM
+Mya,physical,psychological,1.51924412899802,-1.49105752272796,-2.79379693160922,5,ggm_occurrence,0.280655704088375,0.0686131312703439,GGM Occ,Physical → Psychological,Myalgia,GGM
+Dif,physical,psychological,2.52759412589591,-1.94978957600697,-3.06258353578467,3,ggm_occurrence,0.357665068935138,0.328208580036848,GGM Occ,Physical → Psychological,Diff. concentrating,GGM
+Dsk,physical,psychological,0.649334819324421,-0.943953639498883,-2.21757072021927,12,ggm_occurrence,0.148855696183097,0.0149406327317192,GGM Occ,Physical → Psychological,Dry skin,GGM
+Itc,physical,psychological,0.748683349024763,-0.95438543618498,-2.323005440091,11,ggm_occurrence,0.292246117935512,0.0381266870061334,GGM Occ,Physical → Psychological,Itching,GGM
+Wor,psychological,physical,11.9821853326874,-2.7198314526624,-6.18299271525489,2,ggm_occurrence,1.41302062889705,-0.452117094166792,GGM Occ,Psychological → Physical,Worry,GGM
+Ten,psychological,physical,28.3722363303362,-4.21934810023836,-8.70638330556386,1,ggm_occurrence,1.86864115374665,1.34355945553394,GGM Occ,Psychological → Physical,Tension,GGM
+DFA,physical,psychological,0.996474359314899,-1.12598484287213,-2.29591083110518,7,ggm_occurrence,0.575842042271456,0.231023391005787,GGM Occ,Physical → Psychological,Diff. falling asleep,GGM
+Eaw,physical,psychological,0.856928261796837,-1.11312984857894,-2.25117524103705,9,ggm_occurrence,0.22449992736978,0.135729383630918,GGM Occ,Physical → Psychological,Easy waking,GGM
+Irr,psychological,physical,2.24838141410276,-1.16041910205002,-2.83949383671986,5,ggm_occurrence,1.32783651915357,0.503710294325153,GGM Occ,Psychological → Physical,Irritability,GGM
+Sad,psychological,physical,2.56572821431572,-1.23521866015743,-3.16445891095628,4,ggm_occurrence,1.11278251303174,0.0415797879084696,GGM Occ,Psychological → Physical,Sadness,GGM
+Anx,psychological,physical,3.61272475995118,-1.4295549699893,-3.60504084489241,3,ggm_occurrence,1.63428896073603,0.320975207240789,GGM Occ,Psychological → Physical,Anxiety,GGM
+Lib,physical,psychological,2.97693211757852,-2.07000674054145,-3.98208458901632,1,ggm_occurrence,0.368819753354225,0.1154865766066,GGM Occ,Physical → Psychological,Dec. libido,GGM
+Pho,physical,psychological,2.83436823855547,-2.0057386676933,-3.92046368847397,2,ggm_occurrence,0.413899245942767,0.135073730048498,GGM Occ,Physical → Psychological,Dysphoria (sexual),GGM

@@ -1,0 +1,67 @@
+a,b,metric,median,lower,upper,n,point,contrast_type,label,metric_lab
+ising_occurrence,ggm_occurrence,spearman,-0.421357063403782,-0.604794215795328,-0.189488320355951,250,-0.46384872080089,"Same data
+(cross-model)",Occ: Ising vs GGM,Spearman ρ
+ising_occurrence,ggm_occurrence,jaccard5,0,0,0,250,0,"Same data
+(cross-model)",Occ: Ising vs GGM,Top-5 Jaccard
+ising_frequency_ge2,ggm_frequency_ge2,spearman,-0.379532814238042,-0.604056527426783,-0.115083426028921,250,-0.224916573971079,"Same data
+(cross-model)",Freq ≥2: Ising vs GGM,Spearman ρ
+ising_frequency_ge2,ggm_frequency_ge2,jaccard5,0,0,0.111111111111111,250,0,"Same data
+(cross-model)",Freq ≥2: Ising vs GGM,Top-5 Jaccard
+ising_frequency_ge3,ggm_frequency_ge3,spearman,-0.29833147942158,-0.544082313681869,-0.0185221321299053,250,0.0651835372636263,"Same data
+(cross-model)",Freq ≥3: Ising vs GGM,Spearman ρ
+ising_frequency_ge3,ggm_frequency_ge3,jaccard5,0,0,0.111111111111111,250,0,"Same data
+(cross-model)",Freq ≥3: Ising vs GGM,Top-5 Jaccard
+ising_severity_ge2,ggm_severity_ge2,spearman,-0.323692992213571,-0.561361156509429,-0.0351501668520578,250,-0.228279009088629,"Same data
+(cross-model)",Sev ≥2: Ising vs GGM,Spearman ρ
+ising_severity_ge2,ggm_severity_ge2,jaccard5,0,0,0.111111111111111,250,0,"Same data
+(cross-model)",Sev ≥2: Ising vs GGM,Top-5 Jaccard
+ising_severity_ge3,ggm_severity_ge3,spearman,-0.276751946607341,-0.588876529477197,0.0234371523915462,250,-0.0456062291434928,"Same data
+(cross-model)",Sev ≥3: Ising vs GGM,Spearman ρ
+ising_severity_ge3,ggm_severity_ge3,jaccard5,0,0,0.111111111111111,250,0,"Same data
+(cross-model)",Sev ≥3: Ising vs GGM,Top-5 Jaccard
+ising_distress_ge2,ggm_distress_ge2,spearman,-0.391768631813126,-0.639599555061179,-0.159187986651835,250,-0.37174638487208,"Same data
+(cross-model)",Dist ≥2: Ising vs GGM,Spearman ρ
+ising_distress_ge2,ggm_distress_ge2,jaccard5,0,0,0.111111111111111,250,0,"Same data
+(cross-model)",Dist ≥2: Ising vs GGM,Top-5 Jaccard
+ising_distress_ge3,ggm_distress_ge3,spearman,-0.308342602892102,-0.572791991101224,-0.0253948832035595,250,-0.40111234705228,"Same data
+(cross-model)",Dist ≥3: Ising vs GGM,Spearman ρ
+ising_distress_ge3,ggm_distress_ge3,jaccard5,0,0,0.111111111111111,250,0,"Same data
+(cross-model)",Dist ≥3: Ising vs GGM,Top-5 Jaccard
+ggm_occurrence,ggm_frequency,spearman,0.94972191323693,0.899466073414905,0.981012235817575,250,0.975973303670745,"Same model
+(representation)",GGM: Occ vs Freq,Spearman ρ
+ggm_occurrence,ggm_frequency,jaccard5,0.666666666666667,0.428571428571429,1,250,1,"Same model
+(representation)",GGM: Occ vs Freq,Top-5 Jaccard
+ggm_occurrence,ggm_severity,spearman,0.949499443826474,0.893659621802002,0.978097886540601,250,0.974193548387097,"Same model
+(representation)",GGM: Occ vs Sev,Spearman ρ
+ggm_occurrence,ggm_severity,jaccard5,0.666666666666667,0.428571428571429,1,250,1,"Same model
+(representation)",GGM: Occ vs Sev,Top-5 Jaccard
+ggm_occurrence,ggm_distress,spearman,0.948164627363738,0.896484983314794,0.973648498331479,250,0.969744160177976,"Same model
+(representation)",GGM: Occ vs Dist,Spearman ρ
+ggm_occurrence,ggm_distress,jaccard5,0.666666666666667,0.428571428571429,1,250,0.666666666666667,"Same model
+(representation)",GGM: Occ vs Dist,Top-5 Jaccard
+ggm_frequency,ggm_severity,spearman,0.971078976640712,0.931579532814238,0.987096774193548,250,0.986651835372636,"Same model
+(representation)",GGM: Freq vs Sev,Spearman ρ
+ggm_frequency,ggm_severity,jaccard5,1,0.428571428571429,1,250,1,"Same model
+(representation)",GGM: Freq vs Sev,Top-5 Jaccard
+ggm_frequency,ggm_distress,spearman,0.964182424916574,0.921790878754171,0.986796440489433,250,0.983982202447164,"Same model
+(representation)",GGM: Freq vs Dist,Spearman ρ
+ggm_frequency,ggm_distress,jaccard5,0.666666666666667,0.428571428571429,1,250,0.666666666666667,"Same model
+(representation)",GGM: Freq vs Dist,Top-5 Jaccard
+ggm_severity,ggm_distress,spearman,0.966184649610679,0.929310344827586,0.985216907675195,250,0.987986651835373,"Same model
+(representation)",GGM: Sev vs Dist,Spearman ρ
+ggm_severity,ggm_distress,jaccard5,0.666666666666667,0.428571428571429,1,250,0.666666666666667,"Same model
+(representation)",GGM: Sev vs Dist,Top-5 Jaccard
+ising_occurrence,ising_frequency_ge2,spearman,0.636040044493882,0.434949785979808,0.811290322580645,250,0.485205784204672,"Same model
+(representation)",Ising: Occ vs Freq≥2,Spearman ρ
+ising_occurrence,ising_frequency_ge2,jaccard5,0.666666666666667,0.25,1,250,0.666666666666667,"Same model
+(representation)",Ising: Occ vs Freq≥2,Top-5 Jaccard
+ising_occurrence,ising_distress_ge2,spearman,0.643381535038932,0.457953281423804,0.804649610678532,250,0.617352614015573,"Same model
+(representation)",Ising: Occ vs Dist≥2,Spearman ρ
+ising_occurrence,ising_distress_ge2,jaccard5,0.666666666666667,0.25,1,250,0.666666666666667,"Same model
+(representation)",Ising: Occ vs Dist≥2,Top-5 Jaccard
+ising_occurrence,ggm_frequency,spearman,-0.440266963292547,-0.622969966629588,-0.214905450500556,250,-0.486540600667408,Both vary,Occ Ising vs Freq GGM,Spearman ρ
+ising_occurrence,ggm_frequency,jaccard5,0,0,0,250,0,Both vary,Occ Ising vs Freq GGM,Top-5 Jaccard
+ising_occurrence,ggm_severity,spearman,-0.454282536151279,-0.641156840934372,-0.199265850945495,250,-0.466963292547275,Both vary,Occ Ising vs Sev GGM,Spearman ρ
+ising_occurrence,ggm_severity,jaccard5,0,0,0,250,0,Both vary,Occ Ising vs Sev GGM,Top-5 Jaccard
+ising_occurrence,ggm_distress,spearman,-0.458509454949944,-0.65174638487208,-0.223759733036707,250,-0.470522803114572,Both vary,Occ Ising vs Dist GGM,Spearman ρ
+ising_occurrence,ggm_distress,jaccard5,0,0,0,250,0,Both vary,Occ Ising vs Dist GGM,Top-5 Jaccard

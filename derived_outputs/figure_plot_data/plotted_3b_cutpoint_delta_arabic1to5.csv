@@ -1,0 +1,7 @@
+attribute,metric,median,lower,upper
+Frequency,Δ Spearman (cross-model),0.089,-0.222,0.412
+Severity,Δ Spearman (cross-model),0.057,-0.379,0.425
+Distress,Δ Spearman (cross-model),0.077,-0.247,0.377
+Frequency,Δ Top-5 Jaccard (cross-model),0,-0.111,0.111
+Severity,Δ Top-5 Jaccard (cross-model),0,-0.111,0.111
+Distress,Δ Top-5 Jaccard (cross-model),0,-0.111,0.111

@@ -1,0 +1,5 @@
+configuration,edges,possible,badge
+ising_occurrence,93,435,93 / 435 edges (21.4%)
+ggm_frequency,341,435,341 / 435 edges (78.4%)
+ggm_severity,360,435,360 / 435 edges (82.8%)
+ggm_distress,321,435,321 / 435 edges (73.8%)

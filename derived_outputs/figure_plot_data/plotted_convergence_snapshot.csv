@@ -1,0 +1,13 @@
+endpoint,n_draws,top,spearman_against_pooled,spearman_against_native,series
+joint,10000,Itc,0.987986651835373,0.852280311457175,Whole network
+physical,10000,DFA,0.676923076923077,0.143489135179782,Physical sources
+psychological,10000,Anx,0.7,-0.6,Psychological sources
+joint,20000,Itc,0.99154616240267,0.864293659621802,Whole network
+physical,20000,DFA,0.783076923076923,0.373533378711979,Physical sources
+psychological,20000,Anx,0.9,0.3,Psychological sources
+joint,50000,Itc,0.996885428253615,0.871857619577308,Whole network
+physical,50000,DFA,0.919230769230769,0.371225242489248,Physical sources
+psychological,50000,Anx,1,0,Psychological sources
+joint,100000,Itc,1,0.87230255839822,Whole network
+physical,100000,DFA,1,0.291209853434571,Physical sources
+psychological,100000,Anx,1,0,Psychological sources
