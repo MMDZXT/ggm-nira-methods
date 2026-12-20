@@ -1,0 +1,4 @@
+"domain","rank_pairs","negative_spearman","overlap_pairs","top_k","zero_jaccard","negative_spearman_mc_lower","negative_spearman_mc_upper","zero_jaccard_mc_lower","zero_jaccard_mc_upper"
+"all",1000,999,1000,5,986,0.994441075720173,0.999974682512509,0.976621843989686,0.992325498434979
+"physical",1000,358,1000,3,632,0.328241443992924,0.388597509348085,0.601255940077476,0.661964286385041
+"psychological",1000,484,1000,3,0,0.452612227854563,0.515482219779238,NA,NA

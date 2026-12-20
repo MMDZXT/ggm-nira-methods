@@ -1,0 +1,13 @@
+"domain","metric","n_success","lower","median","upper"
+"all","spearman",200,0.697830923248053,0.822246941045606,0.915377364526714
+"all","jaccard1",200,0,0,1
+"all","jaccard3",200,0.2,0.5,1
+"all","jaccard5",200,0.424107142857143,0.666666666666667,1
+"physical","spearman",200,-0.155914601845484,0.223718584135152,0.558288461538462
+"physical","jaccard1",200,0,0,1
+"physical","jaccard3",200,0,0.2,0.5
+"physical","jaccard5",200,0,0.25,0.428571428571429
+"psychological","spearman",200,-0.8025,0.2,0.9
+"psychological","jaccard1",200,0,0,1
+"psychological","jaccard3",200,0.2,0.5,1
+"psychological","jaccard5",200,1,1,1

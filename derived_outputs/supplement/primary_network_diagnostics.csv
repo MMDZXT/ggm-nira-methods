@@ -1,0 +1,5 @@
+"configuration","sample_size","edges","density","association_min_eigen","near_pd","projection_max_change","precision_condition","rho_B","draws_per_condition","max_prevalence_error"
+"ggm_distress",1866,321,0.737931034482759,0.0621400570009486,FALSE,0,121.199598816698,1.035715921967,NA,NA
+"ggm_frequency",1866,341,0.783908045977011,0.0641236105487166,FALSE,0,97.5675029211731,1.13593371816391,NA,NA
+"ggm_severity",1866,360,0.827586206896552,0.0597435029820187,FALSE,0,110.323674730363,1.35033715920915,NA,NA
+"ising_occurrence",1866,93,0.213793103448276,NA,NA,NA,NA,NA,5000,0.0527676312968917
