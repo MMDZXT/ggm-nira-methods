@@ -16,7 +16,7 @@ The empirical component reanalyzes 1,866 records from a hemodialysis symptom sur
 | `dictionary/` | Coding dictionary (`data_dictionary.csv`), SPSS variable codebook, variable names and labels, and symptom short names. |
 | `software/` | Package versions, pinned GitHub source commits, source-file manifest (file name, dimensions, MD5), and R session information. |
 | `methods_details/` | Analysis decision log; computation status with seeds and resampling counts; execution order and seeds; deliverable index; resampling checkpoint report; model-selection framework; supplement guide; and the analysis Methods and Results documents. |
-| `analysis_plan/` | Statistical analysis plan in academic English (`statistical_analysis_plan_academic_English.md`), rewritten from the original Chinese plan for wording only, and the original plan (`statistical_analysis_plan_original_zh.md`). |
+| `analysis_plan/` | Statistical analysis plan for the study (`statistical_analysis_plan.md`). |
 | `derived_outputs/` | Aggregate outputs without participant-level records: result tables, supplemental summaries and diagnostics indexed by bootstrap draw or simulation replicate, and the plotted data of the publication figures. |
 
 ## Data availability
